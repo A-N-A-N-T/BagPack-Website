@@ -1,0 +1,69 @@
+<%- include('./partials/header') %>
+
+
+
+
+
+<!-- Card -->
+
+<div class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+
+
+              <% if (success.length>0) { %>
+        <div class="absolute top-5 left-1/2 -translate-x-1/2 -translate-y-1/2 p-3 rounded-md bg-blue-500">
+            <span class="inline-block mt-1 mb-1 text-white">
+                <%= success %>
+            </span>
+        </div>
+         
+        <% } %>
+
+
+      <div class="w-full max-w-md bg-white rounded-2xl shadow-xl p-8">
+    <h2 class="text-2xl font-bold text-center text-gray-800 mb-6">Owner Login</h2>
+
+    <form action="/owner/admin" method="POST" class="space-y-5">
+      <!-- Owner Name -->
+      <div>
+        <label for="ownerName" class="block text-sm font-medium text-gray-700">Owner Name</label>
+        <input 
+          type="text" 
+          id="ownerName" 
+          name="ownerName" 
+          placeholder="Enter your name" 
+          class="mt-2 w-full px-4 py-2 border rounded-xl shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none"
+          required
+        >
+      </div>
+
+      <!-- Password -->
+      <div>
+        <label for="password" class="block text-sm font-medium text-gray-700">Password</label>
+        <input 
+          type="password" 
+          id="password" 
+          name="password" 
+          placeholder="Enter your password" 
+          class="mt-2 w-full px-4 py-2 border rounded-xl shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none"
+          required
+        >
+      </div>
+
+      <!-- Submit Button -->
+      <button 
+        type="submit" 
+        class="w-full py-2 px-4 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-xl shadow-md transition duration-300"
+      >
+        Login
+      </button>
+    </form>
+  </div>
+
+</div>
+
+
+
+
+
+<%- include('./partials/footer') %>
